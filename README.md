@@ -1,15 +1,17 @@
 # SlabTrack: A Stock-Style Portfolio Tracker for Collectible Cards
 
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Prototype-orange)
 
-**[▶ Try the live prototype](https://whirl-both-41852583.figma.site/)** · **[Watch the demo video](VIDEO_LINK_HERE)**
+**[Try the live prototype](https://whirl-both-41852583.figma.site/)** | **[Watch the demo video](VIDEO_LINK_HERE)**
 
-![SlabTrack dashboard](images/dashboard.png)
+> The login screen is a design mockup. Just click **Log in** to enter the demo. No account is needed.
+
+![SlabTrack dashboard](dashboard.png)
 *The main dashboard: total portfolio value, an interactive time-range chart, and top gainers and losers.*
 
 ## Table of Contents
@@ -21,7 +23,7 @@
 - [How I Built It](#how-i-built-it)
 - [Design Decisions](#design-decisions)
 - [Challenges and What I Learned](#challenges-and-what-i-learned)
-- [How to Run It](#how-to-run-it)
+- [Try It](#try-it)
 - [What's Next](#whats-next)
 - [Contact](#contact)
 - [License](#license)
@@ -65,10 +67,16 @@ In short:
 | Package manager | pnpm |
 
 ## Screenshots
-| | |
-|---|---|
-| ![Login](login.png) *Log in screen* | ![Collection](collection.png) *My Collection with graded/ungraded filters* |
-| ![Open Market](open-market.png) *Open Market screener with sparklines* | ![Account menu](account-menu.png) *Sliding account menu* |
+<table>
+  <tr>
+    <td width="50%"><img src="login.png" alt="Log in screen"><br><em>Log in screen</em></td>
+    <td width="50%"><img src="collection.png" alt="My Collection"><br><em>My Collection with graded/ungraded filters</em></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="open-market.png" alt="Open Market"><br><em>Open Market screener with sparklines</em></td>
+    <td width="50%"><img src="account-menu.png" alt="Account menu"><br><em>Sliding account menu</em></td>
+  </tr>
+</table>
 
 ## Demo Video
 [Watch the walkthrough (VIDEO_LENGTH, with voiceover)](VIDEO_LINK_HERE)
@@ -78,7 +86,7 @@ In the video I log in, scrub the portfolio chart, switch between time ranges, fi
 ## How I Built It
 1. **Planned the product.** I started with the question "what would a stock app look like if the assets were cards?" and listed the screens needed: login, dashboard, collection, market, add card, and profile.
 2. **Set a design system first.** I chose colors, fonts, and spacing up front so every screen would match (see below).
-3. **Generated the prototype in Figma Make** with a detailed prompt, then revised it in rounds. For example, I replaced a "Market open" status (cards don't trade on a schedule) with search and a market index chip.
+3. **Generated the prototype in Figma Make** with a detailed prompt, then revised it in rounds. For example, I replaced a "Market open" status in the top bar (cards don't trade on a schedule) with search and a market index chip.
 4. **Added interactions.** I asked for a draggable chart, working time-range toggles, and the account slide-out menu.
 5. **Published it** and moved the source into this repo.
 
@@ -93,10 +101,15 @@ In the video I log in, scrub the portfolio chart, switch between time ranges, fi
 - **Scoping.** I wanted a lot of screens, so I decided early that only a few needed to be interactive. This kept the project finishable in a day.
 - **Copyright.** My first idea used real card images. After reading about the rules, I switched to placeholders so the public repo stays safe.
 - **Fitting the idea to the product.** A "market open" indicator made sense for stocks but not for cards, so I swapped it for features that actually fit.
-- **Getting AI output into a repo.** Figma Make generated the whole app in one large `App.tsx`. Moving it into GitHub taught me how repos and file uploads work, including that folders must be dragged in rather than selected.
-- **[ADD ONE REAL BUG OR SURPRISE YOU HIT AND HOW YOU FIXED IT.]**
+- **Getting AI output into a repo.** Figma Make generated the whole app in one large `App.tsx`. My first GitHub upload silently left out the `src` and `public` folders, because the "choose your files" button selects files but not folders. Dragging the folders in fixed it, and I learned to check an upload's file list before committing.
+- **Fixing one thing can miss another.** I removed the "Market open" label from the top bar, but it still appeared on the Open Market page. Reviewing every screen after a change is now part of my process.
 
-## How to Run It
+## Try It
+**The quickest way is the [live prototype](https://whirl-both-41852583.figma.site/). No install needed.**
+
+<details>
+<summary>Want to run it on your own computer? (optional)</summary>
+
 You need [Node.js](https://nodejs.org/) and [pnpm](https://pnpm.io/).
 
 ```bash
@@ -111,10 +124,12 @@ pnpm install
 pnpm dev
 ```
 
-Then open the local address printed in your terminal. Or skip all of this and use the [live prototype](https://whirl-both-41852583.figma.site/).
+Then open the local address printed in your terminal.
+</details>
 
 ## What's Next
 - Split the single `App.tsx` into reusable components
+- Remove the leftover "Market open" label on the Open Market page
 - Connect real price data from a licensed card-pricing API
 - Add real accounts and a database so portfolios are saved
 - Build the "Add Card" flow so it actually updates the portfolio
@@ -124,7 +139,7 @@ Then open the local address printed in your terminal. Or skip all of this and us
 I'm happy to hear feedback on the design or UX. Reach out below.
 
 ## Contact
-**Francisco Narvaez** · [LinkedIn](LINKEDIN_URL) · [Email](mailto:fjnjr1@gmail.com) · [More projects](https://github.com/FranciscoN07)
+**Francisco Narvaez** | [LinkedIn](LINKEDIN_URL) | [Email](mailto:fjnjr1@gmail.com) | [More projects](https://github.com/FranciscoN07)
 
 ## License
 Released under the [MIT License](LICENSE).
