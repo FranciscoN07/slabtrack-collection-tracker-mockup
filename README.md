@@ -7,7 +7,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Prototype-orange)
 
-**[Try the live prototype](https://whirl-both-41852583.figma.site/)** | **[Watch the demo video](VIDEO_LINK_HERE)**
+**[Try the live prototype](https://whirl-both-41852583.figma.site/)** | **[Watch the demo video](https://youtu.be/dJz61VTxZBA)**
 
 > The login screen is a design mockup. Just click **Log in** to enter the demo. No account is needed.
 
@@ -79,7 +79,9 @@ In short:
 </table>
 
 ## Demo Video
-[Watch the walkthrough (VIDEO_LENGTH, with voiceover)](VIDEO_LINK_HERE)
+[![SlabTrack demo video](https://img.youtube.com/vi/dJz61VTxZBA/maxresdefault.jpg)](https://youtu.be/dJz61VTxZBA)
+
+[Watch the walkthrough with voiceover on YouTube](https://youtu.be/dJz61VTxZBA)
 
 In the video I log in, scrub the portfolio chart, switch between time ranges, filter the collection by graded and ungraded cards, and open the account menu.
 
