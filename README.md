@@ -100,7 +100,7 @@ In the video I log in, scrub the portfolio chart, switch between time ranges, fi
 - **Built to look like it's for adults.** Data-dense tables, restrained color, and no playful decoration, to suggest investing rather than a toy collection.
 
 ## Challenges and What I Learned
-- **Scoping.** I initially wanted to implement it immediately and make it fully usable, but due to what I had already made I thought it best to put a mockup out there before counting the project. 
+- **Scoping.** I initially wanted to implement it immediately and make it fully usable, but due to what I had already made I thought it best to put a mockup out there before continuing the project. 
 - **Copyright.** My first idea used real card images. After reading about the rules, I switched to placeholders so the public repo stays safe.
 - **Fitting the idea to the product.** A "market open" indicator made sense for stocks but not for cards, so I swapped it for features that actually fit.
 - **Using Figma.** Seeing as this was my first time using figma it was a very steep learning curve to be able to use the tool to the best of its ability but after research and a lot of testing over days
