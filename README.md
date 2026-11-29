@@ -67,8 +67,8 @@ In short:
 ## Screenshots
 | | |
 |---|---|
-| ![Login](images/login.png) *Log in screen* | ![Collection](images/collection.png) *My Collection with graded/ungraded filters* |
-| ![Open Market](images/open-market.png) *Open Market screener with sparklines* | ![Account menu](images/account-menu.png) *Sliding account menu* |
+| ![Login](login.png) *Log in screen* | ![Collection](collection.png) *My Collection with graded/ungraded filters* |
+| ![Open Market](open-market.png) *Open Market screener with sparklines* | ![Account menu](account-menu.png) *Sliding account menu* |
 
 ## Demo Video
 [Watch the walkthrough (VIDEO_LENGTH, with voiceover)](VIDEO_LINK_HERE)
